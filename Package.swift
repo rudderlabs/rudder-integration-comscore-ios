@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "ComScore", url: "https://github.com/comScore/Comscore-Swift-Package-Manager", .upToNextMajor(from: "6.13.0")),
-        .package(name: "Rudder", url: "https://github.com/rudderlabs/rudder-sdk-ios", from: "1.23.0"),
+        .package(name: "Rudder", url: "https://github.com/rudderlabs/rudder-sdk-ios", .upToNextMajor(from: "1.23.0")),
     ],
 
     targets: [
