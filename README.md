@@ -17,10 +17,18 @@ More information on RudderStack can be found [here](https://github.com/rudderlab
 
 1. Add [Comscore](https://www.comscore.com/) as a destination in the [Dashboard](https://app.rudderstack.com/).
 
-2. Rudder-Comscore is available through [CocoaPods](https://cocoapods.org). To install it, simply add the following line to your Podfile:
+2. Rudder-Comscore is available through [Swift Package Manager](https://www.swift.org/documentation/package-manager/). In Xcode, go to **File > Add Package Dependencies**, enter `https://github.com/rudderlabs/rudder-integration-comscore-ios` and add the `Rudder-Comscore` product. Or add it to your `Package.swift`:
+
+```swift
+.package(url: "https://github.com/rudderlabs/rudder-integration-comscore-ios", from: "1.1.0")
+```
+
+> **Note:** CocoaPods trunk is read-only, so Rudder-Comscore is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
+
+Existing CocoaPods users can keep using:
 
 ```ruby
-pod 'Rudder-Comscore', '1.1.0'
+pod 'Rudder-Comscore'
 ```
 
 ## Initialize ```RSClient```
