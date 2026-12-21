@@ -20,7 +20,7 @@ More information on RudderStack can be found [here](https://github.com/rudderlab
 2. Rudder-Comscore is available through [Swift Package Manager](https://www.swift.org/documentation/package-manager/). In Xcode, go to **File > Add Package Dependencies**, enter `https://github.com/rudderlabs/rudder-integration-comscore-ios` and add the `Rudder-Comscore` product. Or add it to your `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/rudderlabs/rudder-integration-comscore-ios", from: "1.1.0")
+.package(url: "https://github.com/rudderlabs/rudder-integration-comscore-ios", from: "1.5.0")
 ```
 
 > **Note:** CocoaPods trunk is read-only, so Rudder-Comscore is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
